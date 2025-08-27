@@ -1,0 +1,11 @@
+[project]
+version = "1.0"
+name="hokagedevsync"
+dependencies = [
+    "paramiko",
+    "typer",
+    "watchdog"
+]
+
+[project.scripts]
+hokagedevsync = "hokagedevsync.cli:app"
